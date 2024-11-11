@@ -67,6 +67,7 @@ body {
     width: 100%;
     max-width: 1440px;
     margin: 0 auto;
+    overflow: hidden;
 }
 
 .container {
@@ -223,4 +224,93 @@ body {
 
 .about__img {
     border-radius: 20px;
+}
+
+.slider {
+    background:
+        url('./assets/img/bg-snow.png') center/cover no-repeat,
+        var(--primary);
+    padding: 60px 0;
+}
+
+.slider__caption {
+    text-align: center;
+    padding-bottom: 12px;
+}
+
+.slider__title {
+    padding-bottom: 19px;
+    text-align: center;
+    color: var(--static-white);
+    letter-spacing: 0.15em;
+}
+
+.slider__list {
+    width: 2000px;
+    padding-bottom: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.slider__item-text {
+    font-weight: 600;
+    font-size: 80px;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--static-white);
+}
+
+.slider__item-img {
+    width: 200px;
+    height: 200px;
+}
+
+.slider__item-img img {
+    border-radius: 20px;
+}
+
+.slider__buttons {
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+}
+
+.arrow__btn {
+    position: relative;
+    border: 1px solid var(--static-white);
+    border-radius: 20px;
+    width: 56px;
+    height: 56px;
+    background-color: transparent;
+}
+
+.arrow__btn--inactive {
+    border: 1px solid var(--static-white-40);
+    pointer-events: none;
+    cursor: default;
+}
+
+.arrow__btn:hover {
+    background-color: #fff;
+}
+
+.arrow__btn:hover span {
+    color: #ff4646;
+}
+
+.slider__arrow {
+    position: absolute;
+    top: 28%;
+    left: 37%;
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    color: var(--static-white);
+}
+
+.slider__arrow--inactive {
+    color: var(--static-white-40);
+    pointer-events: none;
+    cursor: default;
 }
