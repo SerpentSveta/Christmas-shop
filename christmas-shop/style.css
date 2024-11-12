@@ -46,6 +46,7 @@ img {
 a {
     text-decoration: none;
     color: var(--dark);
+    transition: color 0.3s ease-in-out;
 }
 
 ul {
@@ -209,7 +210,7 @@ body {
     padding-top: 60px;
 }
 
-.h2 {
+h2 {
     font-weight: 600;
     font-size: 24px;
     line-height: 1.52;
@@ -373,13 +374,14 @@ body {
     color: var(--tag-pink);
 }
 
-.best-gifts__text {
+h3 {
     font-weight: 600;
     line-height: 1.52;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--dark);
     text-align: left;
+    transition: color 0.3s ease-in-out;
 }
 
 .cta {
@@ -465,4 +467,103 @@ body {
 
 .timer__stick {
     font-size: 25px;
+}
+
+.footer {
+    padding: 60px 8px;
+    background: var(--static-white);
+}
+
+.footer__contacts {
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.contacts__item {
+    width: 100%;
+    max-width: 417px;
+    padding: 20px;
+    border-radius: 20px;
+    background: var(--content-background);
+}
+
+.contacts__link {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+.contacts__tel {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.52;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.contacts__item:hover a,
+.contacts__item:hover h3 {
+    color: var(--primary);
+}
+
+.footer__icons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.icons__link {
+    display: block;
+    padding: 8px;
+    text-align: center;
+}
+
+.social-icon {
+    width: 24px;
+    height: 24px;
+    text-align: center;
+    transition: stroke 0.3s ease-in-out;
+}
+
+.social-icon--instagram {
+    background-image: url(./assets/icons/instagram.svg);
+}
+
+.social-icon--facebook {
+    background-image: url(./assets/icons/facebook.svg);
+}
+
+.social-icon--telegram {
+    background-image: url(./assets/icons/telegram.svg);
+}
+
+.social-icon--x {
+    background-image: url(./assets/icons/X.svg);
+}
+
+.icons__link:hover .social-icon {
+    filter: invert(37%) sepia(24%) saturate(6513%) hue-rotate(337deg) brightness(111%) contrast(103%);
+    cursor: pointer;
+}
+
+.copyright {
+    padding-top: 12px;
+    line-height: 1.48;
+    text-align: center;
+    letter-spacing: 0;
+}
+
+.footer__caption {
+    padding-top: 12px;
+    text-align: center;
+    color: var(--dark);
+}
+
+.footer__caption:hover {
+    color: var(--primary);
+    cursor: pointer;
 }
