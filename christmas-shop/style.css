@@ -80,7 +80,7 @@ body {
 .header__content {
     display: flex;
     justify-content: space-between;
-    padding: 12px 0;
+    padding: 11px 0;
     align-items: center;
 }
 
@@ -101,6 +101,11 @@ body {
     line-height: 1.3;
     text-transform: uppercase;
 }
+
+.nav-menu {
+    margin-top: -3px;
+}
+
 
 .nav-menu__list {
     display: flex;
@@ -127,7 +132,16 @@ body {
     color: var(--primary);
 }
 
+.nav-menu__link--active {
+    border-radius: 12px;
+    background: var(--primary-10);
+    color: var(--primary);
+    pointer-events: none;
+    cursor: default;
+}
+
 .hero {
+    margin-top: 1px;
     background:
         url('./assets/img/bg-ball.png') center/cover no-repeat,
         url('./assets/img/bg-snow.png') center/cover no-repeat,
@@ -176,23 +190,7 @@ h1 {
     color: var(--static-white);
 }
 
-.btn-wrapper {
-    border-radius: 20px;
-    padding: 19px 32px;
-    background: var(--dark);
-    transition: all 0.5s ease-in-out;
-}
-
-.btn-wrapper:hover {
-    background: var(--static-white);
-    cursor: pointer;
-}
-
-.btn-wrapper:hover .btn {
-    color: var(--dark);
-}
-
-.btn {
+.btn-text {
     font-weight: 600;
     font-size: 12px;
     line-height: 1.3;
@@ -201,6 +199,23 @@ h1 {
     text-align: center;
     color: var(--static-white);
     transition: all 0.5s ease-in-out;
+}
+
+
+.btn:hover .btn-text {
+    color: var(--dark);
+}
+
+.btn {
+    border-radius: 20px;
+    padding: 19px 32px;
+    background: var(--dark);
+    transition: all 0.5s ease-in-out;
+}
+
+.btn:hover {
+    background: var(--static-white);
+    cursor: pointer;
 }
 
 .about {
@@ -343,7 +358,7 @@ h2 {
     background:
         url('./assets/img/bg-snow.png') center/cover no-repeat,
         var(--primary);
-    padding: 59px 8px;
+    padding: 58px 8px;
 }
 
 .best-gifts__caption {
@@ -370,9 +385,13 @@ h2 {
     background: var(--content-background);
 }
 
-/* .best-gifts__img {
-    width: 310px;
-} */
+.best-gifts__item:hover {
+    cursor: pointer;
+}
+
+.best-gifts__item:hover h3 {
+    color: var(--primary);
+}
 
 .best-gifts__descr {
     height: 112px;
@@ -419,12 +438,12 @@ h3 {
         url('./assets/img/bg-snow.png') center/cover no-repeat,
         var(--primary);
     border-radius: 0 0 20px 20px;
-    padding: 60px 8px;
+    padding: 65px 8px 62px;
 }
 
 .cta-content {
     margin: 0 auto;
-    padding: 120px 0px;
+    padding: 117px 0px;
     width: 100%;
     max-width: 430px;
     display: flex;
@@ -499,7 +518,7 @@ h3 {
 }
 
 .footer {
-    padding: 60px 8px;
+    padding: 61px 8px;
     background: var(--static-white);
 }
 
@@ -592,12 +611,17 @@ h3 {
     color: var(--dark);
 }
 
-.footer__caption:hover {
+.footer__caption:hover a {
     color: var(--primary);
     cursor: pointer;
 }
 
 /* Page Gifts */
+.header__content--gifts {
+    padding: 12px 0;
+}
+
+
 .gifts-container {
     display: flex;
     flex-direction: column;
