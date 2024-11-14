@@ -282,10 +282,12 @@ h2 {
 
 .slider__caption {
     text-align: center;
+    padding-right: 82px;
     padding-bottom: 14px;
 }
 
 .slider__title {
+    padding-right: 82px;
     padding-bottom: 19px;
     text-align: center;
     color: var(--static-white);
@@ -318,6 +320,7 @@ h2 {
 }
 
 .slider__buttons {
+    padding-right: 82px;
     display: flex;
     justify-content: end;
     gap: 20px;
@@ -452,7 +455,7 @@ h3 {
 
 .cta {
     background:
-        url('./assets/img/bg-forest.png') left/contain no-repeat,
+        url('./assets/img/bg-forest.png') center/cover no-repeat,
         url('./assets/img/bg-snow.png') center/cover no-repeat,
         var(--primary);
     border-radius: 0 0 20px 20px;
@@ -701,8 +704,17 @@ h3 {
     cursor: default;
 }
 
+@media (max-width: 1439px) {
+    .best-gifts {
+        padding: 58px 0;
+    }
+    .best-gifts__list {
+        padding: 0 calc((100% - ((310px*2) + 12px))/2);
+    }
+}
+
 @media (max-width: 1370px) {
-.about__content {
+    .about__content {
         margin: 45px 60px;
         padding: 0;
         max-width: 350px;
@@ -718,7 +730,28 @@ h3 {
         margin: 45px 60px;
         padding: 0;
         max-width: 256px;
-    }}
+    }
+
+    .slider {
+        padding: 60px 0;
+    }
+
+    .slider__title {
+        padding-right: 0;
+    }
+
+    .slider__caption {
+        padding-right: 0;
+    }
+
+    .slider__list {
+        padding-left: 8px;
+    }
+
+    .slider__buttons {
+        padding-right: 8px;
+    }
+}
 
 @media (max-width: 768px) {
     .header {
