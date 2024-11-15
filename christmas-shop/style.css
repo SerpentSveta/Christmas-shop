@@ -394,6 +394,7 @@ h2 {
     display: flex;
     gap: 12px;
     flex-wrap: wrap;
+    justify-content: center;
 }
 
 .best-gifts__item {
@@ -707,6 +708,7 @@ h3 {
     .best-gifts {
         padding: 58px 0;
     }
+
     .best-gifts__list {
         padding: 0 calc((100% - ((310px*2) + 12px))/2);
     }
@@ -722,7 +724,7 @@ h3 {
 
 @media (max-width: 1152px) {
     .footer {
-        padding: 61px 8px;
+        padding: 61px 8px 58px;
     }
 }
 
@@ -734,7 +736,7 @@ h3 {
 
 @media (max-width: 1000px) {
     .about {
-        padding: 59px 8px;
+        padding: 58px 8px;
     }
 
     .about__content {
@@ -797,4 +799,43 @@ h3 {
         cursor: pointer;
     }
 
+    .footer__contacts {
+        gap: 11px;
+    }
+}
+
+@media (max-width: 740px) {
+    .about__wrapper {
+        flex-direction: column;
+    }
+
+    .about__content {
+        max-width: 426px;
+        margin: 0;
+        padding: 60px 20px;
+    }
+
+    .about__img {
+        width: 100%;
+    }
+
+    h3 {
+        line-height: 1.70;
+    }
+
+    .footer__contacts {
+        gap: 9px;
+    }
+
+    .contacts__tel {
+        line-height: 1.65;
+    }
+
+    .contacts__link {
+        gap: 10px;
+    }
+
+    .footer__contacts {
+        margin-bottom: 58px;
+    }
 }
