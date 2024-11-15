@@ -764,6 +764,10 @@ h3 {
     .slider__buttons {
         padding-right: 8px;
     }
+
+    .gifts {
+        padding: 61px 8px;
+    }
 }
 
 @media (max-width: 768px) {
@@ -837,5 +841,15 @@ h3 {
 
     .footer__contacts {
         margin-bottom: 58px;
+    }
+}
+
+@media (max-width: 550px) {
+    .tabs__link {
+        padding: 12px 8px;
+    }
+
+    .tabs__list {
+        gap: 0;
     }
 }
