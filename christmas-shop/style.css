@@ -69,6 +69,7 @@ body {
     max-width: 1440px;
     margin: 0 auto;
     overflow: hidden;
+    position: relative;
 }
 
 .header {
@@ -776,7 +777,17 @@ h3 {
     }
 
     .nav-menu__list {
-        display: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100vw;
+        position: absolute;
+        right: -100vw;
+        top: 64px;
+        padding: 0 20px 30px;
+        height: 100vh;
+        background: var(--static-white);
+        transition: transform 0.5s, visibility 0.5s;
     }
 
     .header__btn {
@@ -789,7 +800,7 @@ h3 {
         gap: 8px;
         background-color: transparent;
         border: none;
-        transition: transform 0.5s;
+        transition: transform 0.5s, visibility 0.5s;
     }
 
     .icon-line {
@@ -801,6 +812,18 @@ h3 {
 
     .header__btn:hover {
         cursor: pointer;
+    }
+
+    .open .header__btn span {
+        transform: rotate(-45deg);
+    }
+
+    .open .header__btn span:first-child {
+        transform: rotate(45deg);
+    }
+
+    .open .header__btn {
+        gap: 0;
     }
 
     .footer__contacts {
