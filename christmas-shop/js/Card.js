@@ -1,41 +1,48 @@
 export class Card {
-    constructor({ id, img, name }) {
+    constructor({ }) {
         this.id = id;
-        this.img = img;
+        this.img = '';
         this.name = name;
+        this.category = category;
     }
 
     // Cards generator
     generateCard() {
-        const card = document.createElement('div');
-        card.className = 'card our-friends__card';
+        const card = document.createElement('li');
+        card.className = 'best-gifts__item';
         card.setAttribute('data-modal-card', `pop-up-${this.id}`);
 
         if (this.img) {
             const img = document.createElement('img');
-            img.className = 'card__img';
-            img.src = this.img;
-            img.alt = `Pet ${this.name}`;
+            img.className = 'best-gifts__img';
+            if (this.category === 'For Work') {
+                img.src = `assets/img/gift-for-work.png`
+            } else if (this.category === 'For Health') {
+                img.src = `assets/img/gift-for-health.png`
+            } else {
+                img.src = `assets/img/gift-for-harmony.png`
+            }
+            img.alt = `Gifts ${this.category}`;
             card.append(img);
         }
 
-        if (this.name) {
-            const title = document.createElement('h4');
-            title.className = 'card__title';
-            title.textContent = this.name;
-            card.append(title);
+        const descrWrapper = document.createElement('div');
+        descrWrapper.className = 'best-gifts__descr';
+        card.append(descrWrapper);
+
+        if (this.category) {
+            const categoryTitle = document.createElement('h4');
+            categoryTitle.className = 'best-gifts__category best-gifts__category--work';
+            title.textContent = this.category;
+            descrWrapper.append(categoryTitle);
         }
 
-        const cardButton = document.createElement('div');
-        cardButton.className = 'card__button';
-
-        const button = document.createElement('button');
-        button.className = 'button';
-        button.type = 'button';
-        button.textContent = 'Learn more';
-
-        cardButton.append(button);
-        card.append(cardButton);
+        if (this.name) {
+            const nameTitle = document.createElement('h3');
+            nameTitle.className = 'best-gifts__text h3';
+            title.textContent = this.name;
+            descrWrapper.append(nameTitle);
+        }
         return card;
     }
 }
