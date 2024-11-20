@@ -677,6 +677,7 @@ h3 {
     display: flex;
     gap: 8px;
     align-items: center;
+    transition: all 0.3s ease-in-out;
 }
 
 .tabs__link {
