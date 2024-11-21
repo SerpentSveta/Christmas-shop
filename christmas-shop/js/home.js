@@ -1,7 +1,7 @@
 import { Card } from "./Card.js";
 import { data } from "./data.js";
 
-const tabsList = document.querySelector('.best-gifts__list');
+const giftsList = document.querySelector('.best-gifts__list');
 const cards = [];
 
 const generateCards = (data) => {
@@ -19,9 +19,9 @@ function shuffle(array) {
 }
 
 const renderCards = (fourCards) => {
-    tabsList.textContent = '';
+    giftsList.textContent = '';
     fourCards.forEach((card) => {
-        tabsList.append(card.generateCard());
+        giftsList.append(card.generateCard());
     });
 };
 
