@@ -4,6 +4,7 @@ import { data } from "./data.js";
 const giftsList = document.querySelector('.best-gifts__list');
 const cards = [];
 
+// Cards
 const generateCards = (data) => {
     data.forEach(card => {
         cards.push(new Card(card));

@@ -1,6 +1,6 @@
 export class Modal {
     constructor({ id, name, category, description, superpowers }) {
-        this.id = id;
+        this.id = `pop-up-${id}`;
         this.img = '';
         this.name = name;
         this.category = category;
@@ -11,8 +11,8 @@ export class Modal {
     // Modal generator
     generateModal() {
         const modal = document.createElement('div');
-        modal.className = 'pop-up hidden';
-        modal.setAttribute('data-modal');
+        modal.className = 'pop-up';
+        modal.setAttribute('data-modal', '');
         modal.setAttribute('id', `pop-up-${this.id}`);
 
         const popUpWindow = document.createElement('div');

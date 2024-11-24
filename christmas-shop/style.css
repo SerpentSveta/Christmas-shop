@@ -663,8 +663,14 @@ h3 {
     z-index: 999;
     background-color: var(--overlay);
     overflow-y: auto;
+    opacity: 0;
+    transform: scale(0);
+    transition: all 0.3s ease;
+}
+
+.pop-up.visible {
     opacity: 1;
-    transition: visibility 0.5s, opacity 0.5s;
+    transform: scale(1);
 }
 
 .hidden {
@@ -984,8 +990,10 @@ h3 {
         transition: transform 0.5s ease-in-out;
     }
 
-    .header__btn:hover {
-        cursor: pointer;
+    @media (hover: hover) {
+        .header__btn:hover {
+            cursor: pointer;
+        }
     }
 
     /* Burger при открытии */
