@@ -697,7 +697,6 @@ h3 {
     width: 100%;
 }
 
-
 .pop-up__window .best-gifts__item:hover {
     cursor: auto;
 }
@@ -771,17 +770,23 @@ h3 {
 
 .superpowers__item {
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    gap: 12px;
 }
 
 .superpowers__text {
     line-height: 1.48;
+    width: 100%;
+    max-width: 184px;
 }
 
 .superpowers__total {
     display: flex;
     gap: 12px;
+}
+
+.superpowers__count {
+    width: 42px;
 }
 
 .rating {
@@ -1011,7 +1016,6 @@ h3 {
 
     .open .nav-menu__list {
         transform: translateX(-100%);
-        visibility: visible;
         z-index: 1;
         margin: auto;
     }
@@ -1078,5 +1082,15 @@ h3 {
 
     .tabs__list {
         gap: 0;
+    }
+}
+
+@media (max-width: 420px) {
+    .pop-up__window {
+        max-width: 364px;
+    }
+
+    .superpowers__text {
+        max-width: 148px;
     }
 }

@@ -17,6 +17,7 @@ giftsList.addEventListener('click', function (event) {
     if (card) {
         const modalId = card.getAttribute('data-modal-card');
         renderModal(modalId);
+        document.body.classList.add('scroll-block');
     }
 });
 
@@ -30,6 +31,17 @@ const renderModal = (modalId) => {
             const closeButton = modalElement.querySelector('.modal__btn');
             closeButton.addEventListener('click', function () {
                 modalElement.classList.add('hidden');
+                document.body.classList.remove('scroll-block');
+            });
+
+            modalElement.addEventListener('click', function (event) {
+                modalElement.classList.add('hidden');
+                document.body.classList.remove('scroll-block');
+            });
+
+            const popUpWindow = modalElement.querySelector('.pop-up__window');
+            popUpWindow.addEventListener('click', function (event) {
+                event.stopPropagation();
             });
         }
     });

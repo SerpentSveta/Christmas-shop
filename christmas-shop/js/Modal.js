@@ -13,7 +13,7 @@ export class Modal {
         const modal = document.createElement('div');
         modal.className = 'pop-up';
         modal.setAttribute('data-modal', '');
-        modal.setAttribute('id', `pop-up-${this.id}`);
+        modal.setAttribute('id', this.id);
 
         const popUpWindow = document.createElement('div');
         popUpWindow.className = 'pop-up__window';
@@ -99,7 +99,10 @@ export class Modal {
 
                 const superpowersText = document.createElement('span');
                 superpowersText.className = 'superpowers__text';
-                superpowersText.textContent = key;
+                const firstLetter = key[0].toUpperCase();
+
+                const remString = key.slice(1);
+                superpowersText.textContent = `${firstLetter}${remString}`;
                 superpowersItem.append(superpowersText);
 
                 const superpowersTotal = document.createElement('div');
@@ -121,6 +124,7 @@ export class Modal {
                 for (let i = 0; i < snowCount; i++) {
                     const ratingImg = document.createElement('img');
                     ratingImg.src = `assets/icons/snow-rating_red.svg`;
+                    ratingImg.className = 'rating__img';
                     rating.append(ratingImg);
                 }
 
@@ -128,6 +132,7 @@ export class Modal {
                     for (let i = 0; i < snowTranspCount; i++) {
                         const ratingImg = document.createElement('img');
                         ratingImg.src = `assets/icons/snow-rating_transp.svg`;
+                        ratingImg.className = 'rating__img';
                         rating.append(ratingImg);
                     }
                 }
