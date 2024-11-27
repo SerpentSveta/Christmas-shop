@@ -975,24 +975,33 @@ h3 {
     }
 
     .header__btn {
-        display: flex;
-        width: 40px;
-        height: 40px;
+        position: relative;
+        display: block;
+        /* display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        gap: 8px;
+        gap: 8px; */
+        width: 40px;
+        height: 40px;
         background-color: transparent;
         border: none;
         transition: transform 0.5s, visibility 0.5s ease-in-out;
     }
 
     .icon-line {
+        position: absolute;
+        top: 15px;
+        left: 9px;
         width: 22px;
-        height: 1px;
+        height: 2px;
         background-color: var(--dark);
         text-align: center;
         transition: transform 0.5s ease-in-out;
+    }
+
+    .icon-line:nth-child(2) {
+        transform: translateY(8px);
     }
 
     @media (hover: hover) {
@@ -1003,7 +1012,7 @@ h3 {
 
     /* Burger при открытии */
     .open .header__btn span {
-        transform: rotate(-45deg);
+        transform: translateY(0) rotate(-45deg);
     }
 
     .open .header__btn span:first-child {
@@ -1011,7 +1020,7 @@ h3 {
     }
 
     .open .header__btn {
-        gap: 0;
+        transform: translateY(5px);
     }
 
     .open .nav-menu__list {
