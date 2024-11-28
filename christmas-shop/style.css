@@ -283,7 +283,7 @@ h2 {
     background:
         url('./assets/img/bg-snow.png') center/cover no-repeat,
         var(--primary);
-    padding: 60px 0 60px 82px;
+    padding: 60px 0;
 }
 
 .slider__caption {
@@ -300,12 +300,20 @@ h2 {
     letter-spacing: 0.15em;
 }
 
+.slider__container {
+    width: 100%;
+    overflow: hidden;
+}
+
 .slider__list {
-    width: 2000px;
+    width: 2157px;
     padding-bottom: 20px;
+    padding-left: 82px;
+    padding-right: 82px;
     display: flex;
     gap: 20px;
     align-items: center;
+    transition: all 0.7s ease-in-out;
 }
 
 .slider__item-text {
@@ -371,7 +379,7 @@ h2 {
     transition: all 0.3s ease-in-out;
 }
 
-.slider__arrow--inactive {
+.arrow__btn--inactive .slider__arrow {
     color: var(--static-white-40);
     pointer-events: none;
     cursor: default;
@@ -934,16 +942,18 @@ h3 {
         padding: 60px 0;
     }
 
+    .slider__list {
+        width: 2009px;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
     .slider__title {
         padding-right: 0;
     }
 
     .slider__caption {
         padding-right: 0;
-    }
-
-    .slider__list {
-        padding-left: 8px;
     }
 
     .slider__buttons {
