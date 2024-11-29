@@ -356,6 +356,17 @@ h2 {
     cursor: default;
 }
 
+.btn__scroll {
+    position: fixed;
+    right: 8px;
+    bottom: 8px;
+    border: 1px solid var(--primary);
+    border-radius: 100px;
+    width: 56px;
+    height: 56px;
+    background: var(--static-white);
+}
+
 @media (hover: hover) {
     .arrow__btn:hover {
         background-color: #fff;
@@ -364,7 +375,7 @@ h2 {
 
 @media (hover: hover) {
     .arrow__btn:hover span {
-        color: #ff4646;
+        color: var(--primary);
     }
 }
 
@@ -377,6 +388,10 @@ h2 {
     height: 14px;
     color: var(--static-white);
     transition: all 0.3s ease-in-out;
+}
+
+.slider__arrow--top {
+    color: var(--primary);
 }
 
 .arrow__btn--inactive .slider__arrow {
